@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.env
+.DS_Store
+my_secret_key.txt
